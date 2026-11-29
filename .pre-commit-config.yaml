@@ -6,7 +6,7 @@
 # Set the default language versions for the hooks
 default_language_version:
   python: python3  # Force all Python hooks to use Python 3
-  node: 26.3.0  # Force all Node hooks to use this specific Node version
+  node: 26.13.1  # Force all Node hooks to use this specific Node version
 
 # https://pre-commit.ci/
 ci:
@@ -102,7 +102,7 @@ repos:
           - mdformat-shfmt==0.2.0  # Mdformat plugin to format shell code blocks » https://github.com/hukkin/mdformat-shfmt/tags
 
   - repo: https://github.com/tox-dev/pyproject-fmt
-    rev: 50e0f3aee9dc5747a5f173f79a7417403c18dda6  # frozen: v2.30.3
+    rev: 44297c38117367c60ae9aeb270694de876ddcddf  # frozen: v2.31.1
     hooks:
       - id: pyproject-fmt
         name: pyproject.toml formatter
@@ -110,7 +110,7 @@ repos:
         args:
           - --indent=4
         additional_dependencies:
-          - tox==4.67.7  # https://github.com/tox-dev/tox/releases/latest
+          - tox==4.67.15  # https://github.com/tox-dev/tox/releases/latest
 
   - repo: https://github.com/abravalheri/validate-pyproject
     rev: 82d21874c3242e4dc27bb47641c996902ef64eef  # frozen: v0.27
