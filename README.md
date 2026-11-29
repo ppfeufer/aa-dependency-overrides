@@ -15,11 +15,31 @@ ______________________________________________________________________
 
 <!-- mdformat-toc start --slug=gitlab --maxlevel=6 --minlevel=2 -->
 
+- [Requirements](#requirements)
 - [Installation](#installation)
 
 <!-- mdformat-toc end -->
 
 ______________________________________________________________________
+
+<!-- requirements:generated:start -->
+
+## Requirements<a name="requirements"></a>
+
+> [!NOTE]
+>
+> All requirements except Python are installed or updated automatically if needed.
+>
+> If the required Alliance Auth version is higher than your installed version, update Alliance Auth manually first to prevent issues.
+
+| Requirement                                             | Version constraint | Comment                                                                                                                     |
+| ------------------------------------------------------- | ------------------ | --------------------------------------------------------------------------------------------------------------------------- |
+| Python                                                  | `>=3.11,<3.15`     |                                                                                                                             |
+| [Alliance Auth](https://pypi.org/project/allianceauth/) | `>=4.11`           | Limit bcrypt to below 5.x                                                                                                   |
+| [Celery](https://pypi.org/project/celery/)              | `!=5.6.1`          | Exclude Celery v5.6.1 due to [this](https://discord.com/channels/399006117012832262/588572778366500864/1455519030839607380) |
+| [Django ESI](https://pypi.org/project/django-esi/)      | `>=9.10.1`         | Limit aiopenapi3 to below 0.11.0, [see here](https://gitlab.com/allianceauth/django-esi/-/work_items/66)                    |
+
+<!-- requirements:generated:end -->
 
 ## Installation<a name="installation"></a>
 
