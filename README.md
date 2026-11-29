@@ -17,6 +17,9 @@ ______________________________________________________________________
 
 - [Requirements](#requirements)
 - [Installation](#installation)
+- [Changelog](#changelog)
+  - [0.11.0 - 2026-09-30](#0110-2026-09-30)
+    - [Changed](#changed)
 
 <!-- mdformat-toc end -->
 
@@ -48,3 +51,17 @@ pip install aa-dependency-overrides==0.11.0
 ```
 
 Restart supervisor.
+
+<!-- changelog:generated:start -->
+
+## Changelog<a name="changelog"></a>
+
+### [0.11.0](https://github.com/ppfeufer/aa-dependency-overrides/compare/v0.10.0...v0.11.0) - 2026-09-30<a name="0110-2026-09-30"></a>
+
+#### Changed<a name="changed"></a>
+
+- Version limit of `aiopenapi3` replaced by minimum version of `django-esi` to deal with the breaking `aiopenapi3` issue in version 0.11.0 - https://gitlab.com/allianceauth/django-esi/-/work_items/66
+
+See the [full changelog](https://github.com/ppfeufer/aa-dependency-overrides/blob/master/CHANGELOG.md).
+
+<!-- changelog:generated:end -->
