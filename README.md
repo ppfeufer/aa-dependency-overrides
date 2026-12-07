@@ -18,8 +18,8 @@ ______________________________________________________________________
 - [Requirements](#requirements)
 - [Installation](#installation)
 - [Changelog](#changelog)
-  - [0.11.0 - 2026-09-30](#0110-2026-09-30)
-    - [Changed](#changed)
+  - [0.12.0 - 2026-12-07](#0120-2026-12-07)
+    - [Removed](#removed)
 
 <!-- mdformat-toc end -->
 
@@ -37,8 +37,8 @@ ______________________________________________________________________
 
 | Requirement                                             | Version constraint | Comment                                                                                                                     |
 | ------------------------------------------------------- | ------------------ | --------------------------------------------------------------------------------------------------------------------------- |
-| Python                                                  | `>=3.11,<3.15`     |                                                                                                                             |
-| [Alliance Auth](https://pypi.org/project/allianceauth/) | `>=4.11`           | Limit bcrypt to below 5.x                                                                                                   |
+| Python                                                  | `>=3.12,<3.15`     |                                                                                                                             |
+| [Alliance Auth](https://pypi.org/project/allianceauth/) | `>=5.7.1`          | Force the use of the latest Alliance Auth version, as some dependencies may have been updated in the meantime               |
 | [Celery](https://pypi.org/project/celery/)              | `!=5.6.1`          | Exclude Celery v5.6.1 due to [this](https://discord.com/channels/399006117012832262/588572778366500864/1455519030839607380) |
 | [Django ESI](https://pypi.org/project/django-esi/)      | `>=9.10.1`         | Limit aiopenapi3 to below 0.11.0, [see here](https://gitlab.com/allianceauth/django-esi/-/work_items/66)                    |
 
@@ -47,7 +47,7 @@ ______________________________________________________________________
 ## Installation<a name="installation"></a>
 
 ```shell
-pip install aa-dependency-overrides==0.11.0
+pip install aa-dependency-overrides==0.12.0
 ```
 
 Restart supervisor.
@@ -56,11 +56,11 @@ Restart supervisor.
 
 ## Changelog<a name="changelog"></a>
 
-### [0.11.0](https://github.com/ppfeufer/aa-dependency-overrides/compare/v0.10.0...v0.11.0) - 2026-09-30<a name="0110-2026-09-30"></a>
+### [0.12.0](https://github.com/ppfeufer/aa-dependency-overrides/compare/v0.11.0...v0.12.0) - 2026-12-07<a name="0120-2026-12-07"></a>
 
-#### Changed<a name="changed"></a>
+#### Removed<a name="removed"></a>
 
-- Version limit of `aiopenapi3` replaced by minimum version of `django-esi` to deal with the breaking `aiopenapi3` issue in version 0.11.0 - https://gitlab.com/allianceauth/django-esi/-/work_items/66
+- Support for Python 3.11
 
 See the [full changelog](https://github.com/ppfeufer/aa-dependency-overrides/blob/master/CHANGELOG.md).
 
